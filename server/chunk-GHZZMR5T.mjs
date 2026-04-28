@@ -1,0 +1,2 @@
+import './polyfills.server.mjs';
+import{a as i}from"./chunk-UZ3GXEV3.mjs";var t=()=>{if(i!==void 0)return i.Capacitor};var n,r;(function(e){e.Unimplemented="UNIMPLEMENTED",e.Unavailable="UNAVAILABLE"})(n||(n={})),function(e){e.Body="body",e.Ionic="ionic",e.Native="native",e.None="none"}(r||(r={}));var l={getEngine(){let e=t();if(e?.isPluginAvailable("Keyboard"))return e.Plugins.Keyboard},getResizeMode(){let e=this.getEngine();return e?.getResizeMode?e.getResizeMode().catch(o=>{if(o.code!==n.Unimplemented)throw o}):Promise.resolve(void 0)}};export{r as a,l as b};
